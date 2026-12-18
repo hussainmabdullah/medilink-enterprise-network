@@ -1,0 +1,6 @@
+WAN Link Segment,Subnet (/30),Mask,Local Router & Interface,Local IP Address,Remote Router & Interface,Remote IP Address,Broadcast
+Canberra – Hobart,172.16.60.0/30,255.255.255.252,R1-CAN (G0/0),172.16.60.1,R2-HOB (G0/0),172.16.60.2,172.16.60.3
+Hobart – Darwin,172.16.60.4/30,255.255.255.252,R2-HOB (G0/1),172.16.60.5,R3-DAR (G0/0),172.16.60.6,172.16.60.7
+Darwin – Gold Coast,172.16.60.8/30,255.255.255.252,R3-DAR (G0/1),172.16.60.9,R4-GC (G0/0),172.16.60.10,172.16.60.11
+Gold Coast – Newcastle,172.16.60.12/30,255.255.255.252,R4-GC (G0/1),172.16.60.13,R5-NEW (G0/0),172.16.60.14,172.16.60.15
+Newcastle – Canberra,172.16.60.16/30,255.255.255.252,R5-NEW (G0/1),172.16.60.17,R1-CAN (G0/1),172.16.60.18,172.16.60.19

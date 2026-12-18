@@ -1,0 +1,15 @@
+# Keep sensitive simulator binaries, raw exports and private data out
+*.pkt
+*.pka
+*.docx
+*.bak
+*.cfg
+*.conf
+*.log
+.env
+.env.*
+*.key
+*.pem
+PRIVATE-REVIEW-DO-NOT-UPLOAD/
+.DS_Store
+Thumbs.db
